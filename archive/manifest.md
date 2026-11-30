@@ -1,6 +1,6 @@
 # Partner Brief Archive — Manifest
 
-_138 entries · 2026-03-25 → 2026-11-27_
+_139 entries · 2026-03-25 → 2026-11-30_
 
 Each row is one daily brief. The subtitle is the at-a-glance theme; the top alert is what was most urgent that day.
 
@@ -372,3 +372,4 @@ Each row is one daily brief. The subtitle is the at-a-glance theme; the top aler
 - **2026-11-25** (Wed) — Wednesday · Nov 25, 2026 · **Lop launched Lacoste Argentina on Plus, and Tennis is at 13:30** · _Cristina's guidelines and OrderFor answers before the Tennis sync, Flexi details and SOW, Fiserv billing questions for Wes_
 - **2026-11-26** (Thu) — Thursday · Nov 26, 2026 · **Cristina is confirmed for Tennis at 13:30, and Flexi still owes Steve two answers** · _Flexi needs a launch date and term by Friday, Elie Mechoulam takes the Spanish-speaking Marketstrat lead, and Bharati's 1:1 left a deck update and a one-pager._
 - **2026-11-27** (Fri) — Friday · Nov 27, 2026 · **Flexi's promo window closes today, and ISIL sent its Partner number** · _Steve needs the 3-year term locked before today ends, the ISIL letter is unblocked, and Latech and Payway want Argentina answers_
+- **2026-11-30** (Mon) — Monday · Nov 30, 2026 · **Flexi needs to pick a contract term in writing, and Pursuit wants an invite list this week** · _Steve's term offer needs Flexi's answer, Maxine wants 300 to 400 ranked orgs before the break, and the deck review is set for Friday at 09:00_

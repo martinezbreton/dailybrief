@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner Brief — Mon Nov 30, 2026</title>
+<style>
+:root {
+  --ink:#0e1420; --ink-soft:#2b3648; --paper:#f7f8fb; --line:#e4e8ef;
+  --card:#ffffff; --muted:#5d6b82; --link:#0057ff;
+  --crit:#b3261e; --crit-bg:#fdecea;
+  --warn:#8a5a00; --warn-bg:#fff4dc;
+  --info:#1c4b8a; --info-bg:#e6efff;
+  --teal:#0f6b60; --teal-bg:#e2f6f2;
+  --win:#256b2a; --win-bg:#e8f6ea;
+  --neutral:#3b4658; --neutral-bg:#eef1f6;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; background:var(--paper); color:var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
+.banner {
+  background: linear-gradient(135deg,#0f2540 0%,#2d4f78 60%,#5a8dc0 100%);
+  color:#fff; padding: 28px 32px; margin: 20px 0 22px; border-radius: 14px;
+  box-shadow: 0 2px 20px rgba(15,37,64,.15);
+}
+.banner .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.banner h1 { margin: 6px 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+.banner .sub { font-size: 14px; opacity: .92; }
+.banner .anchor { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.22); font-size: 14px; }
+.banner .anchor strong { font-weight: 600; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px;
+}
+.card h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: -.005em; }
+.card h2 .count { color: var(--muted); font-weight: 500; margin-left: 6px; font-size: 13px; }
+.card p { margin: 0 0 8px; }
+.card p:last-child { margin-bottom: 0; }
+
+.alert { display: grid; grid-template-columns: 78px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.alert:first-of-type { border-top: 0; padding-top: 4px; }
+.alert .tag {
+  align-self: start; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  padding: 4px 8px; border-radius: 6px; text-align: center;
+}
+.tag.crit { background: var(--crit-bg); color: var(--crit); }
+.tag.warn { background: var(--warn-bg); color: var(--warn); }
+.tag.info { background: var(--info-bg); color: var(--info); }
+.tag.teal { background: var(--teal-bg); color: var(--teal); }
+.tag.win  { background: var(--win-bg);  color: var(--win); }
+.alert .body .headline { font-weight: 600; margin-bottom: 4px; }
+.alert .body .detail { color: var(--ink-soft); font-size: 14px; }
+
+.layer {
+  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: 4px; margin-right: 6px; vertical-align: 1px;
+  background: var(--neutral-bg); color: var(--neutral);
+}
+.layer.owe    { background: #f2dfe7; color: #8a1849; }
+.layer.thread { background: #e6efff; color: #1c4b8a; }
+.layer.context{ background: #eef1f6; color: #3b4658; }
+.layer.history{ background: #eef1f6; color: #3b4658; }
+.layer.signal { background: #e2f6f2; color: #0f6b60; }
+.layer.risk   { background: #fdecea; color: #b3261e; }
+.layer.action { background: #fff4dc; color: #8a5a00; }
+.layer.win    { background: #e8f6ea; color: #256b2a; }
+
+ul.tight { margin: 6px 0 0; padding-left: 20px; }
+ul.tight li { margin: 3px 0; }
+.footer { color: var(--muted); font-size: 12px; margin-top: 22px; text-align: center; }
+.footer a { color: var(--muted); }
+
+.mtg-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+.mtg-row:first-of-type { border-top: 0; padding-top: 0; }
+.mtg-row .t { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.mtg-row .n { color: var(--ink-soft); }
+.mtg-row .cx { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.strike { text-decoration: line-through; opacity: .55; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="banner">
+<div class="kicker">Partner Brief · Monday, November 30, 2026 · Mexico City</div>
+<h1>Flexi needs to pick a contract term in writing, and Pursuit wants an invite list this week</h1>
+<div class="sub">Fabián sent the signed Triciclo and Flexi SOW on Friday. Steve then offered term promos: 1 month free on a 1-year contract, or 3 months free on a 3-year one. Nobody has confirmed the choice in the thread yet. Maxine wants a prioritized Pursuit invite list before the holiday break, and you told her you'd have v1 this week. The LATAM deck review is booked for Friday at 09:00. Marcelo accepted, and Bharati hasn't replied. ISIL's letter is still unsent. All times are Mexico City.</div>
+<a class="jump" href="#lookahead">Jump to look-ahead</a>
+</div>
+<div class="grid">
+
+<h2>Make today count</h2>
+
+<div class="alert">
+<div class="tag crit">Triciclo</div>
+<div class="alert-body">
+<div class="alert-title">Flexi: get the 3-year term confirmed in the thread so Steve can close</div>
+<p>On Friday at 10:13, Fabián shared the Triciclo and Flexi contract signed by both parties. That's the vetted technical plan Mitch required. Steve sent it to Mitchell that morning, and you attached it to the deal. At 10:24 Steve replied to everyone, Fabián and Renata included, with what he can offer. A 1-year contract gets 1 month free, and a 3-year contract gets 3 months free. Fabián said on Thursday that Flexi wants a 3-year term and plans to launch the third week of December. No one has picked an option in the thread since Steve's message.</p>
+<div class="layer action"><strong>Reply this morning</strong> and ask Fabián to confirm the 3-year contract with 3 months free, so Steve can draft the contract. Copy Steve. Then DM Steve to ask whether he needs anything else to close this week.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Pursuit</div>
+<div class="alert-body">
+<div class="alert-title">Invite list v1 this week: 300 to 400 orgs, ranked</div>
+<p>Maxine wants a vetted invite list before the holiday break. Tickets launch the week of Jan 11. Her guidance is 300 to 400 organizations, ranked so you know who to approach first. Only 100 companies can buy, at 2 tickets each. She said it doesn't need two separate groups, but it should start with the must-haves. You agreed and promised v1 by this week. Your question about whether Brazil should be on the list still has no answer. The first Pursuit weekly with Maxine is Thursday at 10:30. Blair hasn't replied to that invite.</p>
+<div class="layer action"><strong>Start the list from your managed book and the Top 50</strong>, with Platinum and Premier at the top, so v1 is ready to review on Thursday. Ask Maxine about Brazil again, or tag Marcelo so he can add his partners.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Bharati</div>
+<div class="alert-body">
+<div class="alert-title">The deck review is Friday at 09:00, and it overlaps Mango</div>
+<p>On Friday evening you booked "LATAM deck review: Partner snapshot and Big brands for 2027" for Fri Dec 4, 09:00 to 09:30. The goal is to review the deck before it ships the week of Dec 15 and agree whether it goes out as a short note or a video. Marcelo accepted this morning. Bharati hasn't replied. You sent Marcelo the working deck on Friday: the NYC deck with updated numbers and new sections. The invite links to a different presentation ID. The slot also overlaps the Mango biweekly. In the 1:1 Bharati asked for an hour, and you booked 30 minutes. The MX agency one-pager isn't started, and it would help to bring it Friday.</p>
+<div class="layer action"><strong>Check that the invite links the deck you're actually editing</strong>, and move Mango. Use this week's open mornings for the deck and the one-pager shortlist, so Friday is a review, not a first look.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">ISIL</div>
+<div class="alert-body">
+<div class="alert-title">ISIL is still waiting on its letter</div>
+<p>Jonathan sent ISIL's Partner account (5216498) on Friday morning, so you have nothing left to wait on. His other asks are approval of their web graphic, plus the logo and its guidelines, keeping masterclasses open for next cycle, and Nicolás's contact at Clúter. Nothing has gone back to ISIL since your Thursday email.</p>
+<div class="layer action"><strong>Before 10:00:</strong> check the account, then sign and send the letter on letterhead. Link the current brand guidelines from the help page, not the 2024 PDF. Send the Clúter intro in the same pass.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag info">Today</div>
+<div class="alert-body">
+<div class="alert-title">Three things at 10:00, then Brainwave and Merlion</div>
+<p><strong>08:30</strong> Big 3 crack-check. <strong>09:00</strong> BFCM Radio. <strong>10:00</strong> Amanda biweekly, the Scaled Team meeting (Bharati's) and BFCM Weekend in Data all overlap. <strong>10:30</strong> Brainwave: Roberto accepted, Azura hasn't replied, and Roberto wants to talk about how they can help Shopify grow. <strong>12:00</strong> Merlion: Nacho is tentative. Your invite says you'll talk through their 2027 plans at Gold. Juan José also confirmed on Friday that Experimentality is taking option 2, separate Partner accounts for LATAM and Spain, and asked for next steps.</p>
+<div class="layer action"><strong>At 10:00, go to the Scaled Team meeting and move Amanda</strong>. The data session can be watched later. Reply to Juan José and Joachim with next steps: Spain creates its new Partner account and tells you, and then you assign it. Send him the meeting notes you owe in the same email.</div>
+</div>
+</div>
+
+<h2 id="threads">Threads in motion</h2>
+<div class="split">
+<div>
+
+<div class="alert">
+<div class="tag win">Triciclo</div>
+<div class="alert-body">
+<div class="alert-title">Flexi's paperwork is complete</div>
+<p>The signed SOW is on the deal and with Mitchell. Steve thanked the team for moving fast. Only the term choice is left.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Simplify</div>
+<div class="alert-body">
+<div class="alert-title">Ecomm Connect Day PO arrived</div>
+<p>Elias asked Andrea on Friday about the PO for the approved Ecomm Connect Day funds, and confirmed an hour later that he'd received it. The MDF is ready for reimbursement.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Tebiko</div>
+<div class="alert-body">
+<div class="alert-title">Lunch &amp; Learn promo is out</div>
+<p>On Friday you sent Mexican partners the reminder for Thursday's session, "Haz que tu cotización venda por ti", with the calendar link and a Q&amp;A form. Daniel accepted Tuesday's 12:00 run-through of the deck, the session flow and the Notion template.</p>
+</div>
+</div>
+
+</div>
+<div>
+
+<div class="alert">
+<div class="tag teal">Argentina</div>
+<div class="alert-body">
+<div class="alert-title">Payway is waiting on finance, and Latech has its answer</div>
+<p>Wes told Emiliano on Friday that the volume info is with finance, which will set the revenue share. Wes doesn't have approval to set it himself. You replied to Andrés on Friday: each provider builds its own integration, so customers and Latech should ask their account executives directly, with volume and dates. In the meantime, projects can launch with the payment methods available today. Friday's meeting with Juan has no notes.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Moxie</div>
+<div class="alert-body">
+<div class="alert-title">Tennis follow-up lands this week</div>
+<p>Capri is taking the 100 free locations ask to Matt and Gabe, then following up with Cristina this week. Tuesday's Moxie biweekly at 09:00 overlaps Cluster's monthly, so decide which one to attend.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Lop</div>
+<div class="alert-body">
+<div class="alert-title">Maru's Uruguay, Chile and Peru ask</div>
+<p>Mariela wants the same information you sent on Nov 18, for three more markets. Her Thursday email still has no reply. Esteban is sending Nike the budget and offering Samsonite a checkout test. Sergio owes the Pursuit workshop and demo proposals.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Carryover</div>
+<div class="alert-body">
+<div class="alert-title">Still open</div>
+<p>The Marketstrat three-way intro with Elie (Spanish with English below). The Dislicores CRM owner check. Lucas's Plus pricing link. Faye's Lop meetup pilot. Companion Hub submissions are due Wednesday, and four bounced contacts still need fixing. Addi goes to Wes only. VNS needs the Q3 PO email and the tier exception answer. Pursuit presale notices to partners. Q1 MDF results in QuickSight.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<h2 id="lookahead">Look-ahead</h2>
+
+<div class="mtg-row">
+<div class="mtg-time">Mon<br>Nov 30</div>
+<div class="mtg-body">
+<div class="mtg-title">Three things at 10:00, then Brainwave</div>
+<p>Newsletter 08:00, Big 3 08:30, BFCM Radio 09:00. Amanda, the Scaled Team and BFCM Weekend in Data are all at 10:00. Brainwave 10:30, Merlion 12:00.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Tue–Wed<br>Dec 1–2</div>
+<div class="mtg-body">
+<div class="mtg-title">Two double-bookings on Tuesday, and Companion Hub is due Wednesday</div>
+<p>Tue: Moxie and Cluster both 09:00, XPRTS 10:00. Disco and AMER Campaign Review are both at 11:00. Wualá 11:30, Tebiko run-through with Daniel 12:00, Andre 14:30. Wed: Latech 09:00, Triciclo/Revie 11:30, Vitamina 12:00, Companion Hub due.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Thu–Fri<br>Dec 3–4</div>
+<div class="mtg-body">
+<div class="mtg-title">Tebiko Lunch &amp; Learn, the first Pursuit weekly, and the deck review</div>
+<p>Thu: Nico 09:00, DNB 10:00, Pursuit weekly 10:30 (bring invite list v1), Tebiko Lunch &amp; Learn 11:00, Co-Marketing Office Hours 14:00. Fri: Getmore Platinum with Bharati 07:30. Deck review with Bharati and Marcelo 09:00, which overlaps Mango. Melissa 09:30. The Dinkbit hold, Alce and Steph are all at 10:00. Kickass 11:00, Alce checkpoint 11:30.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Mon–Fri<br>Dec 7–11</div>
+<div class="mtg-body">
+<div class="mtg-title">Two all-hands to answer, and Bharati's 1:1 on Friday</div>
+<p>Mon: Scaled 10:00, Nassim 11:00, Dango 11:30. Tue: Simplify 10:00, Andre 14:30. Wed: Lab51, Lobo, IFC, Atoms, Town Hall 13:00 (no reply yet), VNS 14:00. Thu: Lop 09:30, Pursuit and Maxi 10:30, Shawn, Experimentality, MaryFrances, AMER Partnership All Hands 13:00 (no reply yet), Co-Marketing Office Hours 14:00. Fri: Bharati 1:1 09:30, which overlaps AMER Campaign Review at 09:45. Charli and Getmore are both at 11:00.</p>
+</div>
+</div>
+
+<div class="foot">Generated 2026-11-30 · Mexico City local time throughout · Slack, Gmail, Calendar and Gemini notes read · Covers Nov 27 &ndash; Nov 30 · 139th brief in the archive</div>
+</div>
+</body>
+</html>
