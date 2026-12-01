@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner Brief — Tue Dec 1, 2026</title>
+<style>
+:root {
+  --ink:#0e1420; --ink-soft:#2b3648; --paper:#f7f8fb; --line:#e4e8ef;
+  --card:#ffffff; --muted:#5d6b82; --link:#0057ff;
+  --crit:#b3261e; --crit-bg:#fdecea;
+  --warn:#8a5a00; --warn-bg:#fff4dc;
+  --info:#1c4b8a; --info-bg:#e6efff;
+  --teal:#0f6b60; --teal-bg:#e2f6f2;
+  --win:#256b2a; --win-bg:#e8f6ea;
+  --neutral:#3b4658; --neutral-bg:#eef1f6;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; background:var(--paper); color:var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
+.banner {
+  background: linear-gradient(135deg,#0f2540 0%,#2d4f78 60%,#5a8dc0 100%);
+  color:#fff; padding: 28px 32px; margin: 20px 0 22px; border-radius: 14px;
+  box-shadow: 0 2px 20px rgba(15,37,64,.15);
+}
+.banner .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.banner h1 { margin: 6px 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+.banner .sub { font-size: 14px; opacity: .92; }
+.banner .anchor { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.22); font-size: 14px; }
+.banner .anchor strong { font-weight: 600; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px;
+}
+.card h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: -.005em; }
+.card h2 .count { color: var(--muted); font-weight: 500; margin-left: 6px; font-size: 13px; }
+.card p { margin: 0 0 8px; }
+.card p:last-child { margin-bottom: 0; }
+
+.alert { display: grid; grid-template-columns: 78px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.alert:first-of-type { border-top: 0; padding-top: 4px; }
+.alert .tag {
+  align-self: start; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  padding: 4px 8px; border-radius: 6px; text-align: center;
+}
+.tag.crit { background: var(--crit-bg); color: var(--crit); }
+.tag.warn { background: var(--warn-bg); color: var(--warn); }
+.tag.info { background: var(--info-bg); color: var(--info); }
+.tag.teal { background: var(--teal-bg); color: var(--teal); }
+.tag.win  { background: var(--win-bg);  color: var(--win); }
+.alert .body .headline { font-weight: 600; margin-bottom: 4px; }
+.alert .body .detail { color: var(--ink-soft); font-size: 14px; }
+
+.layer {
+  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: 4px; margin-right: 6px; vertical-align: 1px;
+  background: var(--neutral-bg); color: var(--neutral);
+}
+.layer.owe    { background: #f2dfe7; color: #8a1849; }
+.layer.thread { background: #e6efff; color: #1c4b8a; }
+.layer.context{ background: #eef1f6; color: #3b4658; }
+.layer.history{ background: #eef1f6; color: #3b4658; }
+.layer.signal { background: #e2f6f2; color: #0f6b60; }
+.layer.risk   { background: #fdecea; color: #b3261e; }
+.layer.action { background: #fff4dc; color: #8a5a00; }
+.layer.win    { background: #e8f6ea; color: #256b2a; }
+
+ul.tight { margin: 6px 0 0; padding-left: 20px; }
+ul.tight li { margin: 3px 0; }
+.footer { color: var(--muted); font-size: 12px; margin-top: 22px; text-align: center; }
+.footer a { color: var(--muted); }
+
+.mtg-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+.mtg-row:first-of-type { border-top: 0; padding-top: 0; }
+.mtg-row .t { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.mtg-row .n { color: var(--ink-soft); }
+.mtg-row .cx { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.strike { text-decoration: line-through; opacity: .55; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="banner">
+<div class="kicker">Partner Brief · Tuesday, December 1, 2026 · Mexico City</div>
+<h1>Moxie has 63 apps against the Dec 8 deadline, and Forus POS is now on Bharati's desk</h1>
+<div class="sub">Cristina emailed this morning. Moxie has 63 apps that need network access declarations, and two blockers it can't clear before Dec 8. You see her at 10:00. Bharati wants the Forus POS deal (400+ locations in Chile) registered through a partner. Sarah says there's no way to discount the POS subscription yet. Steve sent Flexi a 3-year contract. ISIL's letter and the Clúter intro went out yesterday. All times are Mexico City.</div>
+<a class="jump" href="#lookahead">Jump to look-ahead</a>
+</div>
+<div class="grid">
+
+<h2>Make today count</h2>
+
+<div class="alert">
+<div class="tag crit">Moxie</div>
+<div class="alert-body">
+<div class="alert-title">63 apps and the Dec 8 network access deadline: route Cristina's two blockers today</div>
+<p>Cristina wrote at 08:53. Moxie has 63 apps in scope, mostly custom apps for its merchants, and the declarations are in progress. She raised two blockers. First, she wants to confirm that a deploy that includes the declaration will still be accepted after Dec 8, which would leave Dec 8 to Jan 1 to bring apps into compliance. Second, some apps still have React UI extensions on API version 2025-07. Those deploys fail with the declaration until the extensions move to Preact, which won't happen for all of them by Dec 8. She's asking for an extension for those apps and offered the list and a timeline. Her merchants are also in a peak-season code freeze through January. You meet Cristina 1:1 at 10:00. She hasn't accepted the invite yet. Moxie's biweekly is at 09:00, at the same time as Cluster.</p>
+<div class="layer action"><strong>Don't confirm the deadline or promise an extension yourself.</strong> Ask Cristina for the list of affected apps and the migration timeline. Then post both questions in #partner-escalations today, with the app list, and tell her when to expect an answer. Use 10:00 to rank the apps by merchant impact.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Forus</div>
+<div class="alert-body">
+<div class="alert-title">Forus POS: register the lead through Lab51 and set up the channel</div>
+<p>In the group DM, Bharati asked whether Forus is a registered lead. She wants it entered through a partner, with the AE and SE working alongside, and plans to push for steep discounts on the POS Pro subscription. Her reasoning is that payments fees on the volume would make up the margin. Sarah raised two problems. There's no mechanism to discount the POS subscription without engineering work, and she wants to see product-market fit in the region before discounting. Big South American deals usually stall in technical vetting because Shopify Payments isn't available there. You replied that the D2C VTEX migrations went the partner-powered route with Lab51 after the merchant felt underserved, and that Forus wants to know what pricing is possible before it starts a sales process. You promised to come back with findings. Marshall Kurtz owns the technical vetting, and Bharati asked you to set up a channel with him and Sarah.</p>
+<div class="layer action"><strong>Today:</strong> create the channel with Sarah, Marshall and Bharati, and ask Lab51 to register the POS lead. Then send Bharati your findings: store count, current POS, Lab51's role, and what Forus needs to hear before it commits. Offer Lab51's technical team for the vetting.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Bharati</div>
+<div class="alert-body">
+<div class="alert-title">Friday's deck: state the baseline clearly first</div>
+<p>On Monday, in #scaled-crew-amer-latam, Bharati told you and Marcelo that one slide in the PPT update has to say clearly which baseline you plan to move, and then how. The review is Friday at 09:00. Marcelo accepted, Bharati hasn't replied, and it still overlaps Mango. The invite still links a different presentation ID from the deck you sent Marcelo. The MX agency one-pager isn't started yet.</p>
+<div class="layer action"><strong>Rewrite that slide with one baseline number and one target</strong>, then the how. Reply in the thread once it's done. Fix the deck link in the invite and move Mango.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Pursuit</div>
+<div class="alert-body">
+<div class="alert-title">Maxine needs your call on English-only assets, and the invite list is due this week</div>
+<p>In the Pursuit brand brief, Zak recommended English-only marketing assets with a few local-language touches. Maxine made that change but asked for your feedback, since it mostly affects CDMX. That matters because the CDMX content is about 70% Spanish, and Zak's own guidance is that assets should match the language the content is presented in. Sergio sent LOP's speaker proposal with three talks: migrations from Salesforce, Magento and VTEX (the Distrinando multibrand case), how LOP runs operations with AI (a demo of Luma), and supporting global brands in LATAM. You still owe invite list v1 (300 to 400 orgs, ranked) before Thursday's 10:30 weekly. The Scaled Team asked everyone to add CDMX topic recommendations to the shared link.</p>
+<div class="layer action"><strong>Reply to Maxine's comment today:</strong> Spanish, or bilingual, for CDMX assets, because the content is mostly Spanish. Add LOP's three talks to the topic list. Block an hour for the invite list.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag info">Today</div>
+<div class="alert-body">
+<div class="alert-title">Two overlaps this morning, and NRF meetings need booking</div>
+<p><strong>09:00</strong> Moxie and Cluster overlap. <strong>10:00</strong> Cristina 1:1. <strong>11:00</strong> XPRTS (moved here, Edgar accepted) overlaps Disco with Marcelo. The AMER Campaign Review was cancelled. <strong>11:30</strong> Wualá. <strong>12:00</strong> Tebiko run-through with Daniel for Thursday. <strong>14:00</strong> Camilo (Cueros Vélez). Andrea declined the 14:30 slot. Vicki reminded the team that each PSM needs 3 commercially driven partner meetings booked to qualify for an NRF pass. The first check is Dec 10, and the team has 0 of its 15.</p>
+<div class="layer action"><strong>At 09:00, go to Moxie</strong>, since Cristina's apps issue is live, and send Cluster a note. Ask Edgar to move XPRTS, or move Disco with Marcelo. Book your 3 NRF partner meetings before Dec 10.</div>
+</div>
+</div>
+
+<h2 id="threads">Threads in motion</h2>
+<div class="split">
+<div>
+
+<div class="alert">
+<div class="tag win">Triciclo</div>
+<div class="alert-body">
+<div class="alert-title">Flexi has a 3-year contract with platform credits</div>
+<p>Steve sent Flexi the 3-year contract on Monday, with platform credits. That follows the signed Triciclo and Flexi SOW and the December launch plan. The next step is Flexi's signature.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">ISIL</div>
+<div class="alert-body">
+<div class="alert-title">Letter sent, and Clúter is connected</div>
+<p>On Monday you sent the signed Partner letter and approved them saying they're a Shopify Partner on their website, under the Partner terms and brand guidelines. You also offered masterclasses with plenty of notice. Deborah wrote to Nicolás, and he proposed Wednesday or Thursday at 12:00.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Lop</div>
+<div class="alert-body">
+<div class="alert-title">Steve visited LOP in Buenos Aires</div>
+<p>Steve met the LOP team in person this morning. He's impressed with their big-brand work and wants to get their deals assigned to him so he can work them with LOP.</p>
+</div>
+</div>
+
+</div>
+<div>
+
+<div class="alert">
+<div class="tag teal">Brainwave and Merlion</div>
+<div class="alert-body">
+<div class="alert-title">Two follow-ups from Monday</div>
+<p><strong>Brainwave:</strong> Roberto missed the call but sent the Vestidor Rayado SOW, without the commercial terms. It covers a new online store and a move from Cegid to Shopify POS. Plus and Advanced are both still options, with US expansion in view. Alexis and Juan ran the demo. Roberto wants a 2027 joint business plan session with Azura this week or next. You owe Azura an intro to Charli (eCohete) for POS. <strong>Merlion:</strong> you owe Nacho the B2B deck, examples of industrial B2B merchants, and a check on which Querétaro partners are Gold. He's looking at Q2 co-marketing.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Payway</div>
+<div class="alert-body">
+<div class="alert-title">Emiliano wants merchant names</div>
+<p>Emiliano pushed back on your Monday reply. Payway shared its volume and key clients, and wants the same from Shopify: which merchants processing with competitors Payway could win. Wes says the revenue share is still with finance.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Inbound</div>
+<div class="alert-body">
+<div class="alert-title">Andreani, MAJA and the rest of Moxie</div>
+<p><strong>Andreani:</strong> Juan Ignacio Santoro says app review testers can't reach their new app (reference 146899, paused) because Andreani blocks some regions. He's asking for the reviewers' IP addresses. <strong>MAJA:</strong> José says pirated MAJA apparel is showing up on Shopify stores, and the standard reports haven't worked. He wants a more effective channel. <strong>Moxie:</strong> Cammi asked Cristina whether Totto/Nalsani is still a priority, and Steve is chasing BeFra for times.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Carryover</div>
+<div class="alert-body">
+<div class="alert-title">Still open</div>
+<p>Juan José is waiting on next steps for separate accounts, plus his notes. Maru's Uruguay, Chile and Peru pack. The Marketstrat three-way intro with Elie. Companion Hub submissions are due tomorrow, and four bounced contacts still need fixing. Addi goes to Wes only. VNS needs the Q3 PO email and the tier exception answer. You told Dislicores how MSM coverage works on Monday.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<h2 id="lookahead">Look-ahead</h2>
+
+<div class="mtg-row">
+<div class="mtg-time">Tue<br>Dec 1</div>
+<div class="mtg-body">
+<div class="mtg-title">Moxie at 09:00, Cristina at 10:00</div>
+<p>Moxie and Cluster both 09:00. Cristina 10:00, your hold 10:30. XPRTS and Disco both 11:00. Wualá 11:30, Daniel (Tebiko) 12:00, Camilo 14:00.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Wed<br>Dec 2</div>
+<div class="mtg-body">
+<div class="mtg-title">Companion Hub due, and a new Infracommerce sync</div>
+<p>Latech 09:00 (Lucas wants to record it with Fathom). Infracommerce sync with Maxi and team 10:00 (new). Your hold 10:30 to 11:30. Triciclo/Revie 11:30, Vitamina 12:00. Companion Hub submissions are due.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Thu–Fri<br>Dec 3–4</div>
+<div class="mtg-body">
+<div class="mtg-title">Tebiko Lunch &amp; Learn, the first Pursuit weekly, and the deck review</div>
+<p>Thu: Nico 09:00, DNB 10:00, Pursuit weekly 10:30 (bring invite list v1), Tebiko Lunch &amp; Learn 11:00, Co-Marketing Office Hours 14:00. Fri: Getmore Platinum with Bharati 07:30. Deck review with Bharati and Marcelo 09:00, which overlaps Mango. Melissa 09:30. The Dinkbit hold, Alce and Steph are all at 10:00. Kickass 11:00, Alce 11:30, your hold 14:00.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Mon–Fri<br>Dec 7–11</div>
+<div class="mtg-body">
+<div class="mtg-title">The Dec 8 app deadline, the NRF check Dec 10, and Bharati's 1:1</div>
+<p>Mon: Scaled 10:00, Nassim 11:00, Dango 11:30. Tue: the network access deadline, Simplify 10:00, Andre 14:30. Wed: Lab51, Lobo, IFC, Atoms, Town Hall 13:00, VNS 14:00. Thu: first NRF check. Lop 09:30, Pursuit and Maxi 10:30, Shawn, Experimentality, MaryFrances, AMER Partnership All Hands 13:00, Co-Marketing Office Hours 14:00. Fri: Bharati 1:1 09:30, which overlaps AMER Campaign Review at 09:45. Charli and Getmore are both at 11:00.</p>
+</div>
+</div>
+
+<div class="foot">Generated 2026-12-01 · Mexico City local time throughout · Slack, Gmail, Calendar and Gemini notes read · Covers Nov 30 &ndash; Dec 1 · 140th brief in the archive</div>
+</div>
+</body>
+</html>
