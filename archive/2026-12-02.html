@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner Brief — Wed Dec 2, 2026</title>
+<style>
+:root {
+  --ink:#0e1420; --ink-soft:#2b3648; --paper:#f7f8fb; --line:#e4e8ef;
+  --card:#ffffff; --muted:#5d6b82; --link:#0057ff;
+  --crit:#b3261e; --crit-bg:#fdecea;
+  --warn:#8a5a00; --warn-bg:#fff4dc;
+  --info:#1c4b8a; --info-bg:#e6efff;
+  --teal:#0f6b60; --teal-bg:#e2f6f2;
+  --win:#256b2a; --win-bg:#e8f6ea;
+  --neutral:#3b4658; --neutral-bg:#eef1f6;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; background:var(--paper); color:var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
+.banner {
+  background: linear-gradient(135deg,#0f2540 0%,#2d4f78 60%,#5a8dc0 100%);
+  color:#fff; padding: 28px 32px; margin: 20px 0 22px; border-radius: 14px;
+  box-shadow: 0 2px 20px rgba(15,37,64,.15);
+}
+.banner .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.banner h1 { margin: 6px 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+.banner .sub { font-size: 14px; opacity: .92; }
+.banner .anchor { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.22); font-size: 14px; }
+.banner .anchor strong { font-weight: 600; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px;
+}
+.card h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: -.005em; }
+.card h2 .count { color: var(--muted); font-weight: 500; margin-left: 6px; font-size: 13px; }
+.card p { margin: 0 0 8px; }
+.card p:last-child { margin-bottom: 0; }
+
+.alert { display: grid; grid-template-columns: 78px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.alert:first-of-type { border-top: 0; padding-top: 4px; }
+.alert .tag {
+  align-self: start; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  padding: 4px 8px; border-radius: 6px; text-align: center;
+}
+.tag.crit { background: var(--crit-bg); color: var(--crit); }
+.tag.warn { background: var(--warn-bg); color: var(--warn); }
+.tag.info { background: var(--info-bg); color: var(--info); }
+.tag.teal { background: var(--teal-bg); color: var(--teal); }
+.tag.win  { background: var(--win-bg);  color: var(--win); }
+.alert .body .headline { font-weight: 600; margin-bottom: 4px; }
+.alert .body .detail { color: var(--ink-soft); font-size: 14px; }
+
+.layer {
+  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: 4px; margin-right: 6px; vertical-align: 1px;
+  background: var(--neutral-bg); color: var(--neutral);
+}
+.layer.owe    { background: #f2dfe7; color: #8a1849; }
+.layer.thread { background: #e6efff; color: #1c4b8a; }
+.layer.context{ background: #eef1f6; color: #3b4658; }
+.layer.history{ background: #eef1f6; color: #3b4658; }
+.layer.signal { background: #e2f6f2; color: #0f6b60; }
+.layer.risk   { background: #fdecea; color: #b3261e; }
+.layer.action { background: #fff4dc; color: #8a5a00; }
+.layer.win    { background: #e8f6ea; color: #256b2a; }
+
+ul.tight { margin: 6px 0 0; padding-left: 20px; }
+ul.tight li { margin: 3px 0; }
+.footer { color: var(--muted); font-size: 12px; margin-top: 22px; text-align: center; }
+.footer a { color: var(--muted); }
+
+.mtg-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+.mtg-row:first-of-type { border-top: 0; padding-top: 0; }
+.mtg-row .t { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.mtg-row .n { color: var(--ink-soft); }
+.mtg-row .cx { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.strike { text-decoration: line-through; opacity: .55; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="banner">
+<div class="kicker">Partner Brief · Wednesday, December 2, 2026 · Mexico City</div>
+<h1>Flexi signed, and Latech can put names on the Payway leads at 09:00</h1>
+<div class="sub">Steve confirmed Flexi's signature yesterday afternoon. Today is full: Latech at 09:00, then Infracommerce, Moxie with Rohan on Cueros Vélez, Triciclo, Vitamina and Camilo. Latech is the place to get names for the merchants waiting on Payway or Fiserv. Bharati wants you to check her LatAm tabs. Nacho at MAJA is asking for more than the takedown form. All times are Mexico City.</div>
+<a class="jump" href="#lookahead">Jump to look-ahead</a>
+</div>
+<div class="grid">
+
+<h2>Make today count</h2>
+
+<div class="alert">
+<div class="tag crit">Latech</div>
+<div class="alert-body">
+<div class="alert-title">At 09:00, get names for every lead waiting on Payway or Fiserv</div>
+<p>Andrés wrote on Nov 26 about a sizable prospect, plus "other leads" whose migrations depend on the Payway or Fiserv integration. He asked whether either one goes live in Q1 2027. You replied on Friday. You said each provider sets its own launch date, so merchants should ask their account executive with estimated volume and a target date, and projects can launch with today's payment methods and add Payway or Fiserv later. None of those leads has a name yet. Only Newsan, Puppis, Sarkany and Vital have been named so far, and all four wait on Payway. Two other items are still open with Latech. Lucas has been waiting since Nov 20 for a sourced answer on whether the Plus platform percentage applies to cancelled or refunded orders. Juan Cruz planned to pitch Shopify for SharkNinja's online launch in Argentina at a December meeting. Michelle found 47 Latech custom apps that need IP allowlists before Jan 1, and Juan Cruz said they're starting. Andrés and Lucas haven't accepted today's invite.</p>
+<div class="layer action"><strong>For each lead, ask Latech for</strong> the merchant name, current processor, estimated volume and target launch date. Don't commit to a Q1 date. Answer Lucas with the link to the public Plus terms rather than a restated rule. Ask Juan Cruz when the SharkNinja meeting is.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Cueros Vélez</div>
+<div class="alert-body">
+<div class="alert-title">Two rooms on Vélez: agree the roles with Rohan at 10:30, explain them to Camilo at 14:00</div>
+<p>Rohan Cass, the AE, set up "Moxie Digital + Velez + Shopify" at 10:30 with Cristina and Maxime Moyson. Kyle Rushton declined. You meet Camilo Chacón from Cueros Vélez at 14:00, moved from yesterday. In yesterday's 1:1, you told Cristina you'd talk to Camilo to clear up the commercial process and put everything in order. Cristina was going to email you about Nicole first, so you'd have her arguments for that conversation. That email isn't in your inbox yet. The 10:30 room overlaps your BBP hold, and 14:00 overlaps your Preso L&amp;LA hold.</p>
+<div class="layer action"><strong>Use 10:30 to agree who does what:</strong> Rohan on pricing and the contract, Moxie on scope and the build, and you on the partner side. Ask Cristina for the Nicole email before 14:00. Then give Camilo that same split, in plain terms.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Bharati</div>
+<div class="alert-body">
+<div class="alert-title">Check the LatAm tabs today, and choose how you'll cover Friday morning</div>
+<p>At 07:07 in #scaled-crew-amer-latam, Bharati asked you and Marcelo to look over the LatAm tabs she added to the AMER Partners Daily PO and PA Tracker, for Plus SAL creation and closed-won quarter over quarter. She wants you to confirm they look broadly right. Partner Powered isn't included, since it's not in the book of business. Friday is crowded. Getmore with Bharati is at 07:30, and the deck review with her and Marcelo runs 09:00 to 09:30, at the same time as Mango. The eCommerce Society is at Meta's office in Lomas. Doors are open 09:15 to 10:00, nobody gets in after 10:00, and you need ID plus Meta's pre-registration. Your Dinkbit Meta hold is 10:00 to 12:00.</p>
+<div class="layer action"><strong>Review the tabs and reply in her thread today,</strong> listing anything that's off, such as missing partners or deals counted twice. Then decide on Friday. You can take the deck review on the way to Meta, or ask to move it to Thursday. Move Mango either way.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">MAJA</div>
+<div class="alert-body">
+<div class="alert-title">Nacho wants a faster route than the takedown form</div>
+<p>Nacho replied last night and copied his team. The trademark form works reasonably well against sites posing as MAJA's store. It hasn't worked against stores selling pirated MAJA products and other brands. His board has made this a top priority, and he points out that carriers stop serving counterfeiters MAJA reports to them. He's asking for better resolution, an SLA, or something more decisive. At 08:15 you told him you escalated it internally yesterday. A Slack search didn't turn up the escalation post.</p>
+<div class="layer action"><strong>If it isn't posted yet, post the escalation today.</strong> Include the store URLs, the reports already filed and their outcomes. Don't commit to an SLA. Tell Nacho what the next step is once someone owns it.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag info">Today</div>
+<div class="alert-body">
+<div class="alert-title">Seven rooms, and Tebiko prep for tomorrow</div>
+<p><strong>08:30</strong> Nico (Lab51) on Forus. Bharati wants the POS lead registered through a partner, and Marshall Kurtz said he'll review the technical vetting. <strong>09:00</strong> Latech. <strong>10:00</strong> Infracommerce sync with Maxi, Esavignone and Aróstegui. Michelle flagged that Stop Jeans' credit-limit check before the redirect doesn't fit the payments extension rules. She also asked whether Infracommerce submitted a referral and whether an AE has it. <strong>10:30</strong> Moxie and Vélez. <strong>11:30</strong> Triciclo/Revie. Renata hasn't accepted. <strong>12:00</strong> Docecatorce (1214 Consultores) with Tim Wallerstedt. Tim hasn't accepted. <strong>12:30</strong> Vitamina, moved from 12:00. <strong>14:00</strong> Camilo.</p>
+<div class="layer action"><strong>At 08:30, ask Nico to register the Forus POS lead today.</strong> At 10:00, settle the Stop Jeans referral and AE question with Maxi. Before tonight, send Daniel the forum questions and, on WhatsApp, the agency profile: at least a year in business, under 10 people.</div>
+</div>
+</div>
+
+<h2 id="threads">Threads in motion</h2>
+<div class="split">
+<div>
+
+<div class="alert">
+<div class="tag win">Triciclo</div>
+<div class="alert-body">
+<div class="alert-title">Flexi signed</div>
+<p>Steve confirmed it yesterday afternoon, and he credits you. The plan flip waits until Mitchell finishes the VTP. Triciclo's biweekly is at 11:30.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Pursuit</div>
+<div class="alert-body">
+<div class="alert-title">Invite list v1 is out</div>
+<p>You shared v1 yesterday in #pursuit27-cdmx: the 100 most important partners in the region, with 10 spots held for Brazil. Maxine says Atlee prefers keeping the event intimate at about 200 people, so these 100 get 2 tickets each before anyone else is invited. You offered to trim the list if needed. You'll talk it through Thursday at 10:30.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Atoms</div>
+<div class="alert-body">
+<div class="alert-title">Birkenstock México is with Elie</div>
+<p>You introduced César to Elie, the AE, who's based in CDMX and will lead the conversation in Spanish. Everyone wants to try to close it in December.</p>
+</div>
+</div>
+
+</div>
+<div>
+
+<div class="alert">
+<div class="tag teal">Moxie</div>
+<div class="alert-body">
+<div class="alert-title">What came out of yesterday's 1:1 with Cristina</div>
+<p>Moxie's March Plus event is tentatively Mar 9 and 10, with the main content in English. <strong>You owe:</strong> a call with Mónica to vouch for Moxie's experience in the region, the welcome and promo videos for the webinar, and an early release of the March guest list so people can buy tickets. <strong>Cristina owes:</strong> the Order video, an update on pending closes before January, and the app status.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">App security</div>
+<div class="alert-body">
+<div class="alert-title">Partners are moving on IP allowlists</div>
+<p>Innovate's Leandro aims to finish by Dec 18, and he asked Michelle whether switching an app back from "Block all requests" to an allowlist is supported. Propultech answered all six security points. Lobo's Paul has what he needs for the token migration. Michelle and Alli run a session Thursday on security and where to win in 2027. She asked which partners from your book to invite.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Carryover</div>
+<div class="alert-body">
+<div class="alert-title">Still open</div>
+<p>Book 3 commercially driven NRF meetings before the Dec 10 check. Set up the Forus channel with Sarah, Marshall and Bharati. The B2B deck, examples and Gold check for Merlion's Nacho. The Azura intro to Charli (eCohete). Industrias Suarez picked Advanced with Contra Studio. Matt needs the store transfer accepted before Dec 31, and Mauricio would rather transfer after the 8 to 10 week migration. LOP has the sample Plus contract, for reference only. Addi goes to Wes only.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<h2 id="lookahead">Look-ahead</h2>
+
+<div class="mtg-row">
+<div class="mtg-time">Wed<br>Dec 2</div>
+<div class="mtg-body">
+<div class="mtg-title">Latech at 09:00, two Vélez rooms</div>
+<p>Nico (Lab51) 08:30, Latech 09:00, Infracommerce 10:00. Moxie and Vélez 10:30, which overlaps BBP. Triciclo/Revie 11:30, Docecatorce 12:00, Vitamina 12:30. Camilo 14:00, which overlaps Preso L&amp;LA.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Thu<br>Dec 3</div>
+<div class="mtg-body">
+<div class="mtg-title">Tebiko Lunch &amp; Learn and the Pursuit weekly</div>
+<p>Nico (Cluster) 09:00, but he declined, so check whether it's moving. DNB 10:00. Pursuit weekly with Maxine 10:30 to cover the invite list. Tebiko Lunch &amp; Learn 11:00: you open with 15 minutes on the structure and Tebiko's story, Daniel presents for 30, then Q&amp;A. Co-Marketing Office Hours 14:00.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Fri<br>Dec 4</div>
+<div class="mtg-body">
+<div class="mtg-title">Getmore with Bharati, the deck review, and the eCommerce Society at Meta</div>
+<p>Getmore Platinum with Bharati 07:30. Deck review with Bharati and Marcelo 09:00 to 09:30, which overlaps Mango. eCommerce Society doors 09:15 to 10:00 at Meta, Pedregal 24 (bring ID). Dinkbit Meta hold 10:00 to 12:00. Melissa is at 09:30, and Alce and Steph are both at 10:00. Kickass 11:00, Alce/Bryan checkpoint 11:30.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Mon–Fri<br>Dec 7–11</div>
+<div class="mtg-body">
+<div class="mtg-title">The Dec 8 app deadline, the NRF check, and the EOY Town Hall</div>
+<p>Mon: Scaled 10:00, Nassim 11:00, Dango 11:30. Tue: the network access deadline, Simplify 10:00, Andre 14:30. Wed: Lab51, Lobo, IFC, Atoms, Town Hall 13:00, VNS 14:00. Thu: first NRF check. The new EOY Commercial Town Hall is 10:00 to 11:00, which overlaps Lop 09:30 and Pursuit and Maxi 10:30. You haven't responded yet. Fri: Bharati 1:1 09:30, which overlaps AMER Campaign Review at 09:45. Charli and Getmore are both at 11:00.</p>
+</div>
+</div>
+
+<div class="foot">Generated 2026-12-02 · Mexico City local time throughout · Slack, Gmail, Calendar and Gemini notes read · Covers Dec 1 &ndash; Dec 2 · 141st brief in the archive</div>
+</div>
+</body>
+</html>

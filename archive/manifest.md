@@ -1,6 +1,6 @@
 # Partner Brief Archive — Manifest
 
-_140 entries · 2026-03-25 → 2026-12-01_
+_141 entries · 2026-03-25 → 2026-12-02_
 
 Each row is one daily brief. The subtitle is the at-a-glance theme; the top alert is what was most urgent that day.
 
@@ -377,3 +377,4 @@ Each row is one daily brief. The subtitle is the at-a-glance theme; the top aler
 ## December 2026
 
 - **2026-12-01** (Tue) — Tuesday · Dec 1, 2026 · **Moxie has 63 apps against the Dec 8 deadline, and Forus POS is now on Bharati's desk** · _Cristina needs routing on two app blockers, Bharati wants the Forus POS lead registered through Lab51, and Maxine needs your call on Pursuit asset language_
+- **2026-12-02** (Wed) — Wednesday · Dec 2, 2026 · **Flexi signed, and Latech can put names on the Payway leads at 09:00** · _Latech owes names for the leads waiting on Payway or Fiserv, Camilo needs the commercial process explained, and Bharati wants her LatAm tabs checked_
