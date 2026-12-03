@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Partner Brief — Thu Dec 3, 2026</title>
+<style>
+:root {
+  --ink:#0e1420; --ink-soft:#2b3648; --paper:#f7f8fb; --line:#e4e8ef;
+  --card:#ffffff; --muted:#5d6b82; --link:#0057ff;
+  --crit:#b3261e; --crit-bg:#fdecea;
+  --warn:#8a5a00; --warn-bg:#fff4dc;
+  --info:#1c4b8a; --info-bg:#e6efff;
+  --teal:#0f6b60; --teal-bg:#e2f6f2;
+  --win:#256b2a; --win-bg:#e8f6ea;
+  --neutral:#3b4658; --neutral-bg:#eef1f6;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; background:var(--paper); color:var(--ink); font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
+.banner {
+  background: linear-gradient(135deg,#0f2540 0%,#2d4f78 60%,#5a8dc0 100%);
+  color:#fff; padding: 28px 32px; margin: 20px 0 22px; border-radius: 14px;
+  box-shadow: 0 2px 20px rgba(15,37,64,.15);
+}
+.banner .kicker { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+.banner h1 { margin: 6px 0 6px; font-size: 24px; font-weight: 700; letter-spacing: -.01em; }
+.banner .sub { font-size: 14px; opacity: .92; }
+.banner .anchor { margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.22); font-size: 14px; }
+.banner .anchor strong { font-weight: 600; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 18px 20px;
+}
+.card h2 { margin: 0 0 12px; font-size: 15px; font-weight: 700; letter-spacing: -.005em; }
+.card h2 .count { color: var(--muted); font-weight: 500; margin-left: 6px; font-size: 13px; }
+.card p { margin: 0 0 8px; }
+.card p:last-child { margin-bottom: 0; }
+
+.alert { display: grid; grid-template-columns: 78px 1fr; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+.alert:first-of-type { border-top: 0; padding-top: 4px; }
+.alert .tag {
+  align-self: start; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase;
+  padding: 4px 8px; border-radius: 6px; text-align: center;
+}
+.tag.crit { background: var(--crit-bg); color: var(--crit); }
+.tag.warn { background: var(--warn-bg); color: var(--warn); }
+.tag.info { background: var(--info-bg); color: var(--info); }
+.tag.teal { background: var(--teal-bg); color: var(--teal); }
+.tag.win  { background: var(--win-bg);  color: var(--win); }
+.alert .body .headline { font-weight: 600; margin-bottom: 4px; }
+.alert .body .detail { color: var(--ink-soft); font-size: 14px; }
+
+.layer {
+  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: 4px; margin-right: 6px; vertical-align: 1px;
+  background: var(--neutral-bg); color: var(--neutral);
+}
+.layer.owe    { background: #f2dfe7; color: #8a1849; }
+.layer.thread { background: #e6efff; color: #1c4b8a; }
+.layer.context{ background: #eef1f6; color: #3b4658; }
+.layer.history{ background: #eef1f6; color: #3b4658; }
+.layer.signal { background: #e2f6f2; color: #0f6b60; }
+.layer.risk   { background: #fdecea; color: #b3261e; }
+.layer.action { background: #fff4dc; color: #8a5a00; }
+.layer.win    { background: #e8f6ea; color: #256b2a; }
+
+ul.tight { margin: 6px 0 0; padding-left: 20px; }
+ul.tight li { margin: 3px 0; }
+.footer { color: var(--muted); font-size: 12px; margin-top: 22px; text-align: center; }
+.footer a { color: var(--muted); }
+
+.mtg-row { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 6px 0; border-top: 1px dashed var(--line); font-size: 14px; }
+.mtg-row:first-of-type { border-top: 0; padding-top: 0; }
+.mtg-row .t { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.mtg-row .n { color: var(--ink-soft); }
+.mtg-row .cx { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.strike { text-decoration: line-through; opacity: .55; }
+
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 720px) { .split { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="banner">
+<div class="kicker">Partner Brief · Thursday, December 3, 2026 · Mexico City</div>
+<h1>Bharati wants the slipped-deals answer today, and tomorrow's Meta doors close at 10:00</h1>
+<div class="sub">Yesterday Bharati asked why so many LatAm mid-market deals left Q4. She wants an answer today. You've covered the xBR side, so Brazil and Michelle's offer are still open. Nico needs you to confirm the POS pricing he gave Forus. Transbank wrote asking how to connect its terminals to Shopify POS. Tomorrow you speak at the eCommerce Society at Meta, the doors shut at 10:00, and five meetings collide with it. The full set of Payway questions went out this morning. All times are Mexico City.</div>
+<a class="jump" href="#lookahead">Jump to look-ahead</a>
+</div>
+<div class="grid">
+
+<h2>Make today count</h2>
+
+<div class="alert">
+<div class="tag crit">Bharati</div>
+<div class="alert-body">
+<div class="alert-title">Close the loop on the slipped deals before end of day</div>
+<p>In #scaled-crew-amer-latam, Bharati asked why most of the LatAm mid-market deals dated for Q4 have dropped out of the quarter. She called it concerning and asked you to come back today. She also asked whether bandwidth was the cause and said she'd escalate accordingly. Within minutes you showed most of it was a close-date reset, with deals re-dated into 2027 in one pass on Nov 25. At 11:32 you followed up on xBR: it isn't bandwidth. Merchants have said they won't replatform until after peak season, and one deal is waiting on POS pricing. The Brazil deals still have no explanation in the thread. Michelle offered to set up time on any deals that could be pulled forward with creative solutions, and that offer is unanswered.</p>
+<div class="layer action"><strong>Post one closing reply in the thread today.</strong> Ask Marcelo to cover the Brazil deals, or cover them yourself with Alexis. Accept Michelle's offer for the deals where the VTEX migration offer, which ends Dec 31, gives the merchant a reason to sign this month. The Moxie VTEX migrations in Colombia are the clearest candidates. Name the deals in the reply so Bharati can see what's being worked.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Forus</div>
+<div class="alert-body">
+<div class="alert-title">Nico asked you to confirm the POS pricing he gave Forus</div>
+<p>Nico told Andrés Vizcarrondo at Forus three things. Each expansion store includes 20 POS Pro locations at no extra cost, so Vans Chile, Vans Colombia and Vans Peru each get 20. Every location after the 20th has a monthly fee. And because Chile has no Shopify Payments, Shopify charges no transaction fee on POS sales. He asked you to confirm, and Andrés reacted with a thumbs-up. This matches what we know. The 20 are included on every Plus store, and the waiver beyond 20 requires Shopify Payments as the retail processor, so it doesn't apply in Chile. Each store also tops out at 200 locations. With 400+ locations, the per-location fee is the number that decides this deal, and it's the subscription Bharati wants to discount. Sarah says there's no mechanism for that yet.</p>
+<div class="layer action"><strong>Reply to Nico confirming his read,</strong> and link the public POS pricing page instead of restating the fee. Don't hint at a discount while it's still with Bharati and Sarah. If the Forus channel with Sarah, Marshall and Bharati isn't up yet, set it up today.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Transbank</div>
+<div class="alert-body">
+<div class="alert-title">Transbank wants to connect its terminals to Shopify POS</div>
+<p>Roberto Andrés Álvarez of Transbank, which runs most card acceptance in Chile, wrote this morning after a long silence. Several of their clients are asking for Shopify POS with Transbank's terminals. He wants the steps, the requirements, and the right person at Shopify to talk to. It's a new payments provider asking, and in Chile, in-store payments are the gap behind deals like Forus.</p>
+<div class="layer action"><strong>Before you reply, check the route with Marshall or in #partner-escalations.</strong> New providers apply at shopify.com/paymentsplatformapplication, which is invite-only. Not the Partner Dashboard chat. Confirm whether in-person terminal integrations go the same way. Today, acknowledge Roberto and say you're confirming the right team. Don't promise a timeline or a contact name.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag warn">Meta</div>
+<div class="alert-body">
+<div class="alert-title">Tomorrow at Meta: doors close at 10:00, and five meetings collide with it</div>
+<p>This morning you went over logistics with Edgar from Dinkbit. Doors at Meta México, Pedregal 24, are open from 09:15 to 10:00 and close after that. Entry is first come, first served, with several security filters, and you need official ID. Meta's preregistration link hasn't arrived, and Edgar says Meta is behind sending them. You'll take the 09:00 deck review from the Starbucks at Torre Virreyes, then walk over. You'll present from your own laptop, so bring the adapter. Gemini's notes put your speaking slot at 9:15, which is the door-opening time, so confirm it. These all overlap the event or your walk over: Mango 09:00, Melissa 09:30, Alce 10:00, Kickass 11:00 and the Alce/Bryan checkpoint 11:30.</p>
+<div class="layer action"><strong>Today:</strong> confirm your speaking time with Edgar, and ask him to chase the preregistration link. Use the 14:00 block to finish the talk. Move all five meetings now, so nobody is waiting for you at 10:00.</div>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag info">Today</div>
+<div class="alert-body">
+<div class="alert-title">Pursuit, Tebiko, and the Flexi flip</div>
+<p><strong>10:30</strong> Pursuit weekly with Maxine. She asked who besides you and Marcelo should approve the invite list, and whether Bharati wants to review it. You said you'd remind Bharati. CDMX ticket pricing is set at MX$3,000. Meghan introduced Michelle, who now leads Pursuit ops and logistics. <strong>11:00</strong> Tebiko Lunch &amp; Learn, Partner del Mes. You sent the reminder at 08:28. <strong>14:00</strong> the Meta talk prep block overlaps Co-Marketing Office Hours, which you haven't responded to. <strong>Flexi:</strong> Mitchell is finishing the VTP and says it's good to flip. He wants to check how the CRM products show Shopify Payments as a secondary gateway next to Mercado Pago.</p>
+<div class="layer action"><strong>At 10:30, settle who signs off on the invite list</strong> and give Maxine a date for it. Answer Mitchell's CRM products question this morning, so Flexi flips today.</div>
+</div>
+</div>
+
+<h2 id="threads">Threads in motion</h2>
+<div class="split">
+<div>
+
+<div class="alert">
+<div class="tag win">Payway</div>
+<div class="alert-body">
+<div class="alert-title">All the open questions went to Payway in one email</div>
+<p>Last night Wes shared finance's question list. This morning you sent Emiliano a single bilingual email covering merchant count and average GMV per category, wallets and MODO, how bank promotions are funded, how Payway charges merchants, and how it compares with Mercado Pago. Wes and Bruno are copied. You sent your read on the volume estimate and rev share internally. The finance decision is still pending.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">App security</div>
+<div class="alert-body">
+<div class="alert-title">Latech is fully compliant on IP allowlists</div>
+<p>Michelle sees all green lights for Latech after Juan Cruz finished the work. LOP's Esteban handed the work to Joaquin, who will report status. Michelle and Alli run their session on security and where to win in 2027 today, and she asked which partners from your book to invite.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag win">Vitamina</div>
+<div class="alert-body">
+<div class="alert-title">Vitamina reaches Gold on Jan 1</div>
+<p>In yesterday's catch-up: 18 active stores against a goal of 20 for the year. <strong>You owe:</strong> the podcast link, and the final dates for the Shopify CDMX event once they're set.</p>
+</div>
+</div>
+
+</div>
+<div>
+
+<div class="alert">
+<div class="tag teal">Cueros Vélez</div>
+<div class="alert-body">
+<div class="alert-title">NRF is in Rohan's hands, and two follow-ups from Camilo are yours</div>
+<p>Jorge asked Rohan for a specific NRF time. Rohan is still confirming which Shopify leader will join, so he sent the NRF events open for invitation requests. Yesterday Camilo told you Colombia is 80% of Cueros Vélez's sales and is waiting on their SAP migration. Peru, Ecuador, Guatemala and Panama are planned for next year. <strong>You owe Camilo:</strong> the confirmed GMV threshold for a dedicated Plus account manager, and Cristina's official read on landing the Colombia integrations.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Follow-ups</div>
+<div class="alert-body">
+<div class="alert-title">What went out last night, and what came back</div>
+<p>You asked Known Online for status on International Sport, and Galileo for the launch date on Lady Stork. You offered both office hours. Docecatorce rebooked for Monday 14:00 with Tim. Julia nudged Arturo Calle for a signing date and wants to align with Moxie on the 2027 plan. Steve leaves for Toronto Saturday and is back in Palermo February to April, so Latech's coffee with him moves to February. Debora is still waiting on Mercado Pago contacts in four countries for her Spanish retailer.</p>
+</div>
+</div>
+
+<div class="alert">
+<div class="tag teal">Carryover</div>
+<div class="alert-body">
+<div class="alert-title">Still open</div>
+<p>Book 3 commercially driven NRF meetings before the Dec 10 check. Set up the Forus channel with Sarah, Marshall and Bharati. Send Merlion's Nacho the B2B deck and examples, and check his Gold status. Make the Azura intro to Charli (eCohete). Matt needs the store transfer accepted before Dec 31. Moxie still owes the Order video, the pending-closes update and the app status. Addi goes to Wes only.</p>
+</div>
+</div>
+
+</div>
+</div>
+
+<h2 id="lookahead">Look-ahead</h2>
+
+<div class="mtg-row">
+<div class="mtg-time">Thu<br>Dec 3</div>
+<div class="mtg-body">
+<div class="mtg-title">Pursuit, Tebiko, and the Meta talk prep</div>
+<p>DNB 10:00. Pursuit weekly 10:30. Tebiko Lunch &amp; Learn 11:00 to 12:00. Meta talk prep 14:00 to 15:15, which overlaps Co-Marketing Office Hours 14:00.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Fri<br>Dec 4</div>
+<div class="mtg-body">
+<div class="mtg-title">Getmore with Bharati, the deck review, then the eCommerce Society at Meta</div>
+<p>Getmore Platinum with Bharati 07:30. Deck review with Bharati and Marcelo 09:00 to 09:30, taken from Torre Virreyes. It overlaps Mango. Doors at Meta, Pedregal 24, are 09:15 to 10:00, and you need ID. Dinkbit Meta hold 10:00 to 12:00. To move: Melissa 09:30, Alce 10:00, Kickass 11:00, Alce/Bryan checkpoint 11:30. Steph's 1:1 moved to Dec 10.</p>
+</div>
+</div>
+
+<div class="mtg-row">
+<div class="mtg-time">Mon–Fri<br>Dec 7–11</div>
+<div class="mtg-body">
+<div class="mtg-title">The Dec 8 app deadline, the NRF check, and two town halls</div>
+<p>Mon: Scaled 10:00, Nassim 11:00, Dango 11:30, Docecatorce with Tim 14:00. Tue: the network access deadline, Simplify 10:00, Andre 14:30. Wed: Lab51, Lobo, IFC, Atoms, Town Hall 13:00, VNS 14:00. Thu: first NRF check. EOY Commercial Town Hall 10:00, which overlaps Lop 09:30 and Pursuit and Maxi 10:30. MaryFrances 13:00 overlaps the AMER Partnership All Hands. Steph's 1:1 is now 14:00, against Co-Marketing Office Hours. Fri: your 1:1 at 09:30 overlaps the AMER Campaign Review at 09:45. Charli and Getmore are both at 11:00.</p>
+</div>
+</div>
+
+<div class="foot">Generated 2026-12-03 · Mexico City local time throughout · Slack, Gmail, Calendar and Gemini notes read · Covers Dec 2 &ndash; Dec 3 · 142nd brief in the archive</div>
+</div>
+</body>
+</html>
